@@ -3,6 +3,9 @@
 
 [![Whatsapp](https://img.shields.io/badge/Contacto-WhatsApp-%2322BC18)](https://wa.me/50557418454)
 [![Support](https://img.shields.io/badge/Correo%20-Gmail-red)](allstarf123@gmail.com)
+[![Version](https://img.shields.io/badge/version-1.0.0-22BC18?style=flat-square)](https://github.com/ToxiPain/Snakechat/releases)
+[![Status](https://img.shields.io/badge/status-in%20development-orange?style=flat-square)](https://github.com/ToxiPain/Snakechat)
+[![Updates](https://img.shields.io/badge/updates-follow%20development-blue?style=flat-square)](https://github.com/ToxiPain/Snakechat/commits/main)
 
 SnakeChat es un proyecto de API WebSocket basado en una conexión no oficial de WhatsApp Web, diseñado principalmente para ser utilizado en Python. No requiere tokens ni claves externas para funcionar. Soporta interacciones con WhatsApp Web y es totalmente compatible con WhatsApp Multi-Devices. Al mismo tiempo, se busca que la conexión proporcione la mayoría de las funciones operativas básicas para evitar el uso de varias bibliotecas y dependencias adicionales en tu proyecto.
 
@@ -58,9 +61,3 @@ SnakeChat utiliza métodos no oficiales de conexión a WhatsApp Web, cuyo uso pu
 
 ### Runea el ejemplo:
 **Ver script de ejemplo:** [Example](https://github.com/ToxiPain/Snakechat/blob/main/example/example.py)
-
-
-[![Version](https://img.shields.io/badge/version-1.0.0-22BC18?style=flat-square)](https://github.com/ToxiPain/Snakechat/releases)
-[![Status](https://img.shields.io/badge/status-in%20development-orange?style=flat-square)](https://github.com/ToxiPain/Snakechat)
-[![Updates](https://img.shields.io/badge/updates-follow%20development-blue?style=flat-square)](https://github.com/ToxiPain/Snakechat/commits/main)
-
