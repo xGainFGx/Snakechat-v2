@@ -52,9 +52,9 @@ await client.read_msg(umsg)
 await client.react_msg(chat_jid, "👍", target=umsg)
 ```
 
-### Disclaimer 
+### Disclaimer:
 Este proyecto no es oficial de Whatsapp ni está afiliado ni respaldado por Meta. Todas las marcas y logotipos pertenecen a sus respectivos propietarios ([whatsapp.com](https://www.whatsapp.com/)).
 SnakeChat utiliza métodos no oficiales de conexión a WhatsApp Web, cuyo uso puede provocar restricciones o bloqueos de cuenta. El uso de esta herramienta es bajo tu propia responsabilidad. Los desarrolladores no se hacen responsables de las consecuencias derivadas de su uso.
 
 ### Runea el ejemplo:
-**Ver scripts de ejemplo: <a href="https://github.com/ToxiPain/snakechat/src/example/example.py">Examples</a>**
+**Ver script de ejemplo:** [Example](https://github.com/ToxiPain/Snakechat/blob/main/example/example.py)
