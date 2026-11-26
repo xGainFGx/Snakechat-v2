@@ -38,6 +38,24 @@ SnakeChat es un proyecto de API WebSocket basado en una conexión no oficial de 
 
 
 ### Ejemplo de uso:
+**Crear la instancia de `SnakeChatClient` e inicializar:**
+```python
+import asyncio
+from client import SnakeChatClient
+
+client = SnakeChatClient(debug=False)
+```
+**Escuchar cuando la conexión esté lista:**
+```python
+@client.on("ready")
+async def on_ready(jid: str):
+    print(f"[+] Conectado como: {jid}")
+```
+**Ejecutar el bot (punto de entrada):**
+```python
+if __name__ == "__main__":
+    asyncio.run(client.start())
+```
 **Envio de mensajes:**
 ```python
 await client.send_msg(chat_jid, "¡Hola Mundo!")
