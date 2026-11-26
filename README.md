@@ -9,29 +9,29 @@ SnakeChat es un proyecto de API WebSocket basado en una conexión no oficial de 
 ### Información:
 * **SnakeChat no requiere el uso de Selenium u otros navegadores que afecten la velocidad de respuesta, ya que basa su funcionamiento directamente en websockets, lo que genera una interfaz de usuario funcional basado en lenguaje Python. Esto también implica que el proyecto en cuestión que utilice SnakeChat no utilizará más de 1GB de RAM en recursos para su funcionamiento estandar, támbien permitiendo el uso de JID a diferencia de alternativas como Playwright/Puppeteer sino con los métodos mencionados anteriormente.**
 
-### Funciones:
-| Compatibilidad con   | Status  |  Ejemplo  |
-|-----|---|
+### Funciones
+| Compatibilidad con | Status | Ejemplo |
+|---|:---:|---|
 | Multidevice | ✅ | Vinculación MD |
 | Chat privado y grupos | ✅ | Funciones disponibles |
 | Leer mensajes | ✅ | Función de visto |
 | Envío de mensajes de texto | ✅ | Text Message |
-| Envio de mensajes de respuesta | ✅ | Reply Message |
-| Información de usuario | ✅ | Name, LID, Status, etc |
+| Envío de mensajes de respuesta | ✅ | Reply Message |
+| Información de usuario | ✅ | Name, LID, Status, etc. |
 | Reacciones de mensajes | ✅ | Con todos los emoji |
 | Estado: Escribiendo | ✅ | Simular escritura |
-| Mencionar usuarios | ⏭️ | Proximamente... |
-| Mencionar grupos | ⏭️ | Proximamente... |
-| Enviar media (imagen/audio/documentos) | ⏭️ | Proximamente... |
-| Enviar stickers (imagen/gif) | ⏭️ | Proximamente... |
-| Enviar video | ⏭️ | Proximamente... |
-| Leer información de grupo | ⏭️ | Proximamente... |
-| Leer eventos tiempo real de grupo | ⏭️ | Proximamente... |
-| Modificar grupos/participantes | ⏭️ | Proximamente... |
-| Crear encuestas | ⏭️ | Proximamente... |
-| Enviar botones | ⏭️ | Proximamente... |
-| Enviar listas | ⏭️ | Proximamente... |
-| Enviar contactos | ⏭️ | Proximamente... |
+| Mencionar usuarios | ⏭️ | Próximamente... |
+| Mencionar grupos | ⏭️ | Próximamente... |
+| Enviar media (imagen/audio/documentos) | ⏭️ | Próximamente... |
+| Enviar stickers (imagen/GIF) | ⏭️ | Próximamente... |
+| Enviar video | ⏭️ | Próximamente... |
+| Leer información de grupo | ⏭️ | Próximamente... |
+| Leer eventos en tiempo real de grupo | ⏭️ | Próximamente... |
+| Modificar grupos/participantes | ⏭️ | Próximamente... |
+| Crear encuestas | ⏭️ | Próximamente... |
+| Enviar botones | ⏭️ | Próximamente... |
+| Enviar listas | ⏭️ | Próximamente... |
+| Enviar contactos | ⏭️ | Próximamente... |
 
 ### Instalación 
 **Instala de forma sencilla usando:**
