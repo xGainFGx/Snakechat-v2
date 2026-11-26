@@ -98,6 +98,5 @@ SnakeChat utiliza métodos no oficiales de conexión a WhatsApp Web, cuyo uso pu
 ### Runea el ejemplo:
 **Ver script de ejemplo:** [Example](https://github.com/ToxiPain/Snakechat/blob/main/example/example.py)
 - - -
-### Un Café?
 [![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/toxipain)
 
