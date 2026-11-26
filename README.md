@@ -44,17 +44,25 @@ import asyncio
 from client import SnakeChatClient
 
 client = SnakeChatClient(debug=False)
-```
-**Escuchar cuando la conexión esté lista:**
-```python
+
+# Escuchar cuando la conexión esté lista:
 @client.on("ready")
 async def on_ready(jid: str):
     print(f"[+] Conectado como: {jid}")
-```
-**Ejecutar el bot (punto de entrada):**
-```python
+
+# Ejecutar el bot (punto de entrada)
 if __name__ == "__main__":
     asyncio.run(client.start())
+```
+
+**Escuchar mensajes entrantes:**
+```python
+from wapipeline.connection import IncomingMessage
+
+@client.on("message")
+async def on_message(umsg: IncomingMessage):
+    if not umsg.text:
+        return
 ```
 **Envio de mensajes:**
 ```python
