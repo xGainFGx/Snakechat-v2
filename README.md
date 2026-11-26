@@ -34,10 +34,18 @@ SnakeChat es un proyecto de API WebSocket basado en una conexión no oficial de 
 | Enviar contactos | ⏭️ | Próximamente... |
 
 
-## Ejemplo de uso
+### Ejemplo de uso
 **Envio de mensajes:**
 ```python
-await client.send_msg(chat_jid, "¡Hola Mundo desde SnakeChat! 🐍")
+await client.send_msg(chat_jid, "¡Hola Mundo!")
+```
+**Envio de respuesta de mensaje:**
+```python
+await client.reply_msg(chat_jid, "¡Hola Mundo!", quoted=umsg)
+```
+**Lectura de mensajes:**
+```python
+await client.read_msg(umsg)
 ```
 
 ### Instalación 
