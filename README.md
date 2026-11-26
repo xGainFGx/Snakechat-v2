@@ -2,7 +2,7 @@
 </p>
 
 [![Whatsapp](https://img.shields.io/badge/Contacto-WhatsApp-%2322BC18)](https://wa.me/50557418454)
-[![Support](https://img.shields.io/badge/Correo%20-Gmail-red)](allstarf123@gmail.com)
+[![Support](https://img.shields.io/badge/Correo%20-Gmail-red)](mailto:allstarf123@gmail.com)
 [![Version](https://img.shields.io/badge/version-1.0.0-22BC18?style=flat-square)](https://github.com/ToxiPain/Snakechat/releases)
 [![Status](https://img.shields.io/badge/status-in%20development-orange?style=flat-square)](https://github.com/ToxiPain/Snakechat)
 [![Updates](https://img.shields.io/badge/updates-follow%20development-blue?style=flat-square)](https://github.com/ToxiPain/Snakechat/commits/main)
