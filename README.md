@@ -8,10 +8,10 @@
 [![Updates](https://img.shields.io/badge/updates-follow%20development-blue?style=flat-square)](https://github.com/ToxiPain/Snakechat/commits/main)
 
 SnakeChat es un proyecto de API WebSocket basado en una conexión no oficial de WhatsApp Web, diseñado principalmente para ser utilizado en Python. No requiere tokens ni claves externas para funcionar. Soporta interacciones con WhatsApp Web y es totalmente compatible con WhatsApp Multi-Devices. Al mismo tiempo, se busca que la conexión proporcione la mayoría de las funciones operativas básicas para evitar el uso de varias bibliotecas y dependencias adicionales en tu proyecto.
-- - -
+
 ### Información:
 * **SnakeChat no requiere el uso de Selenium u otros navegadores que afecten la velocidad de respuesta, ya que basa su funcionamiento directamente en websockets, lo que genera una interfaz de usuario funcional basado en lenguaje Python. Esto también implica que el proyecto en cuestión que utilice SnakeChat no utilizará más de 1GB de RAM en recursos para su funcionamiento estandar, támbien permitiendo el uso de JID a diferencia de alternativas como Playwright/Puppeteer sino con los métodos mencionados anteriormente.**
-
+- - -
 ### Funciones:
 | Compatibilidad con | Status | Ejemplo |
 |---|:---:|---|
@@ -35,7 +35,7 @@ SnakeChat es un proyecto de API WebSocket basado en una conexión no oficial de 
 | Enviar botones | ⏭️ | Próximamente... |
 | Enviar listas | ⏭️ | Próximamente... |
 | Enviar contactos | ⏭️ | Próximamente... |
-
+- - -
 ### Instalación:
 **Instalación directa:**
 ```bash
@@ -45,7 +45,7 @@ py -m pip install "git+https://github.com/ToxiPain/Snakechat.git"
 ```txt
 snakechat @ git+https://github.com/ToxiPain/Snakechat.git
 ```
-
+- - -
 ### Ejemplo de uso:
 **Crear la instancia de `SnakeChatClient` e inicializar:**
 ```python
@@ -90,10 +90,11 @@ await client.read_msg(umsg)
 ```python
 await client.react_msg(chat_jid, "👍", target=umsg)
 ```
-
+- - -
 ### Disclaimer:
 Este proyecto no es oficial de Whatsapp ni está afiliado ni respaldado por Meta. Todas las marcas y logotipos pertenecen a sus respectivos propietarios ([whatsapp.com](https://www.whatsapp.com/)).
 SnakeChat utiliza métodos no oficiales de conexión a WhatsApp Web, cuyo uso puede provocar restricciones o bloqueos de cuenta. El uso de esta herramienta es bajo tu propia responsabilidad. Los desarrolladores no se hacen responsables de las consecuencias derivadas de su uso.
-
+- - -
 ### Runea el ejemplo:
 **Ver script de ejemplo:** [Example](https://github.com/ToxiPain/Snakechat/blob/main/example/example.py)
+- - -
