@@ -9,7 +9,7 @@ SnakeChat es un proyecto de API WebSocket basado en una conexión no oficial de 
 ### Información:
 * **SnakeChat no requiere el uso de Selenium u otros navegadores que afecten la velocidad de respuesta, ya que basa su funcionamiento directamente en websockets, lo que genera una interfaz de usuario funcional basado en lenguaje Python. Esto también implica que el proyecto en cuestión que utilice SnakeChat no utilizará más de 1GB de RAM en recursos para su funcionamiento estandar, támbien permitiendo el uso de JID a diferencia de alternativas como Playwright/Puppeteer sino con los métodos mencionados anteriormente.**
 
-### Funciones
+### Funciones:
 | Compatibilidad con | Status | Ejemplo |
 |---|:---:|---|
 | Multidevice | ✅ | Vinculación MD |
@@ -58,3 +58,9 @@ SnakeChat utiliza métodos no oficiales de conexión a WhatsApp Web, cuyo uso pu
 
 ### Runea el ejemplo:
 **Ver script de ejemplo:** [Example](https://github.com/ToxiPain/Snakechat/blob/main/example/example.py)
+
+
+[![Version](https://img.shields.io/badge/version-1.0.0-22BC18?style=flat-square)](https://github.com/ToxiPain/Snakechat/releases)
+[![Status](https://img.shields.io/badge/status-in%20development-orange?style=flat-square)](https://github.com/ToxiPain/Snakechat)
+[![Updates](https://img.shields.io/badge/updates-follow%20development-blue?style=flat-square)](https://github.com/ToxiPain/Snakechat/commits/main)
+
