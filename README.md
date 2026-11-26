@@ -34,25 +34,29 @@ SnakeChat es un proyecto de API WebSocket basado en una conexión no oficial de 
 | Enviar contactos | ⏭️ | Próximamente... |
 
 
-### Ejemplo de uso
+### Ejemplo de uso:
 **Envio de mensajes:**
 ```python
 await client.send_msg(chat_jid, "¡Hola Mundo!")
 ```
-**Envio de respuesta de mensaje:**
+**Envio de respuesta de mensajes:**
 ```python
 await client.reply_msg(chat_jid, "¡Hola Mundo!", quoted=umsg)
 ```
-**Lectura de mensajes:**
+**Lectura de mensajess:**
 ```python
 await client.read_msg(umsg)
 ```
+**Reacción de mensajes:**
+```python
+await client.react_msg(chat_jid, "👍", target=umsg)
+```
 
-### Instalación 
-**Instala de forma sencilla usando:**
-   ```bash
-   pip install snakechat
-   ```
+### Disclaimer 
+Este proyecto no está afiliado, asociado, autorizado ni respaldado oficialmente por WhatsApp o sus empresas afiliadas. El sitio web oficial se encuentra en [whatsapp.com](https://www.whatsapp.com/).
+"WhatsApp" y todas las marcas, logotipos e imágenes relacionadas son propiedad de sus respectivos titulares.
+SnakeChat utiliza métodos de conexión no oficiales basados en WhatsApp Web. Su uso puede implicar riesgos, incluyendo restricciones o bloqueos temporales o permanentes de tu cuenta. No se garantiza un funcionamiento continuo ni la ausencia de consecuencias por parte de WhatsApp.
+El uso de este proyecto es bajo tu propia responsabilidad. Los desarrolladores no se hacen responsables de posibles bloqueos, suspensiones o daños derivados de su utilización. Se recomienda utilizarlo de forma responsable y revisar los [Términos de servicio de WhatsApp](https://www.whatsapp.com/legal/terms-of-service/).
 
 ### Runea el ejemplo:
 **Ver scripts de ejemplo: <a href="https://github.com/ToxiPain/snakechat/src/example/example.py">Examples</a>**
