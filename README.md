@@ -53,10 +53,8 @@ await client.react_msg(chat_jid, "👍", target=umsg)
 ```
 
 ### Disclaimer 
-Este proyecto no está afiliado, asociado, autorizado ni respaldado oficialmente por WhatsApp o sus empresas afiliadas. El sitio web oficial se encuentra en [whatsapp.com](https://www.whatsapp.com/).
-"WhatsApp" y todas las marcas, logotipos e imágenes relacionadas son propiedad de sus respectivos titulares.
-SnakeChat utiliza métodos de conexión no oficiales basados en WhatsApp Web. Su uso puede implicar riesgos, incluyendo restricciones o bloqueos temporales o permanentes de tu cuenta. No se garantiza un funcionamiento continuo ni la ausencia de consecuencias por parte de WhatsApp.
-El uso de este proyecto es bajo tu propia responsabilidad. Los desarrolladores no se hacen responsables de posibles bloqueos, suspensiones o daños derivados de su utilización. Se recomienda utilizarlo de forma responsable y revisar los [Términos de servicio de WhatsApp](https://www.whatsapp.com/legal/terms-of-service/).
+Este proyecto no es oficial de Whatsapp ni está afiliado ni respaldado por Meta. Todas las marcas y logotipos pertenecen a sus respectivos propietarios ([whatsapp.com](https://www.whatsapp.com/)).
+SnakeChat utiliza métodos no oficiales de conexión a WhatsApp Web, cuyo uso puede provocar restricciones o bloqueos de cuenta. El uso de esta herramienta es bajo tu propia responsabilidad. Los desarrolladores no se hacen responsables de las consecuencias derivadas de su uso.
 
 ### Runea el ejemplo:
 **Ver scripts de ejemplo: <a href="https://github.com/ToxiPain/snakechat/src/example/example.py">Examples</a>**
