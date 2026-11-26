@@ -36,6 +36,15 @@ SnakeChat es un proyecto de API WebSocket basado en una conexión no oficial de 
 | Enviar listas | ⏭️ | Próximamente... |
 | Enviar contactos | ⏭️ | Próximamente... |
 
+### Instalación:
+**Instalación directa:**
+```bash
+py -m pip install "git+https://github.com/ToxiPain/Snakechat.git"
+```
+**Instalación vía archivo `requirements.txt`:**
+```txt
+snakechat @ git+https://github.com/ToxiPain/Snakechat.git
+```
 
 ### Ejemplo de uso:
 **Crear la instancia de `SnakeChatClient` e inicializar:**
@@ -54,7 +63,6 @@ async def on_ready(jid: str):
 if __name__ == "__main__":
     asyncio.run(client.start())
 ```
-
 **Escuchar mensajes entrantes:**
 ```python
 from wapipeline.connection import IncomingMessage
@@ -63,6 +71,8 @@ from wapipeline.connection import IncomingMessage
 async def on_message(umsg: IncomingMessage):
     if not umsg.text:
         return
+
+    chat_jid = umsg.chat_jid
 ```
 **Envio de mensajes:**
 ```python
