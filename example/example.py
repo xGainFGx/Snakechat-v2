@@ -1,6 +1,4 @@
 # Ejemplo completo: funciones de SnakeChat
-# Demuestra: send_msg, reply_msg, read_msg, typing, react_msg + info de umsg
-# Funciona en chat individual (@s.whatsapp.net) y grupos (@g.us)
 import asyncio
 import sys
 import os
